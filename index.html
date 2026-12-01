@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="description" content="shark">
+        <meta name="viewport" content="width=device-width,initial-scale=1
+        .0">
+            <link rel="icon" href="https://tse1.mm.bing.net/th/id/OIP.mufHthzhvbBwcncJ91UKlgHaD3?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" sizes="32x32">
+        <title>ocean</title>
+        <style>
+            *{ 
+                padding: 0;
+                margin: 0;
+                box-sizing: border-box;
+
+            }
+            .sharks{
+                height: 90vh;
+                position: relative;
+                overflow:hidden;
+                color: rgb(233, 240, 246);
+
+            }
+            .bg-video{
+                position: absolute;
+                width: 100%;
+                height:100% ;
+                object-fit: cover;
+            }
+            .nothing{
+                position:absolute;
+                inset: 0;
+                background-color:rgba(0,18, 35,0.6);
+            }
+            .topnav{
+                position: relative;
+                z-index: 2;
+                display: flex;
+                align-items: center;
+                gap: 30px;
+                padding: 25px 6%;
+
+            }
+            .topnav h1{
+                margin: auto;
+                color: aliceblue;
+                
+            }
+             .navv{
+                list-style-type: none;
+                display: flex;
+                gap: 20px;
+            }
+            .content{
+                position: relative;
+                z-index: 2;
+                text-align: center;
+                top:20%;
+                padding: 20px;
+                font-size:30px;
+                text-transform: uppercase;
+            }
+            .cards{
+                display: grid;
+                grid-template-columns: repeat(5,1fr);
+                gap:25px;
+                background-color:rgb(11, 154, 215);
+                padding: 8px;
+                margin:8px;
+            }
+            .card{
+                background-color: aliceblue;
+                border-radius: 15px ;
+                overflow: hidden;
+                box-shadow:0 5px 20px black;
+                transition: 0.3s;
+            }
+            .cards:hover{
+                transform:translateY(-8px);
+            }
+            .card img{
+                width: 100%;
+                height: 200px;
+                object-fit: cover;
+
+            }
+            .cards h3{
+                color:aqua;
+                padding: 15px;
+            }
+            .card p{
+                padding:0px 15px 20px
+            }
+            .aboutsharks{
+                display: flow-root;
+                 padding: 15px;
+                margin: 13.89px auto;
+
+
+            }
+            .aboutsharks img{
+                width:100%;
+               
+            }
+            .as{
+                width:45%;
+                float:left;
+                margin:15px;
+                padding:20px;
+                color:midnightblue;
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            }
+            .im{
+                width:45%;
+                float: left;
+                
+            }
+            .as h2{
+                font-size: 50px;
+                text-decoration:underline;
+                text-transform:capitalize;
+            }
+            .as p{
+                font-style:italic;
+                font-size: 30px;
+            }
+            .label{
+                font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                font-size:30px;
+                font-style:italic;
+                color: navy;
+                padding: 5px;
+                margin: 5px;
+                animation:ani 2s ease-in-out;
+                
+            }
+            @keyframes ani{
+                from{
+                    opacity:0;
+                    transform: translateX(-45px);
+
+                }
+                to{
+                    opacity: 1;
+                    transform: translateX(45px);
+                }
+            }
+            .c{
+                font-size: 25px;
+                font-family:monospace;
+                font-style: italic;
+                color: rgb(0, 253, 215);
+                margin-top: 10px;
+                padding: 10px;
+            }
+            body{
+             animation:tion 3s ease-in-out infinite alternate; 
+             background:linear-gradient(90deg,rgb(1, 77, 102),rgb(9, 115, 150),rgb(105, 174, 197),rgb(165, 197, 208));       
+             background-size:200% 200%;
+            }
+            @keyframes tion{
+                from{
+                    background-position: left;
+                }
+                to{background-position: right;}
+            }
+            
+              
+            
+
+        </style>
+   </head>
+   <body>
+      <header class="sharks">
+                 
+        <video autoplay muted loop playsinline class="bg-video">
+            <source src="shark-video.mp4" type="video/mp4">
+        </video>
+        <div class="nothing">
+
+        </div>
+        <nav class="topnav">
+             <h1>ALL ABOUT SHARKS</h1> 
+              
+                <ul class="navv">
+                     <li><a href="#">Home</a></li>
+                    <li><a href="#a">About sharks</a></li>
+                    <li><a href="#pss">popular shark species</a></li>
+                    <li><a href="#wdsl">where do sharks live?</a></li>
+                    <li><a href="#wdse">What do sharks eat?</a></li>
+                     <li><a href="#sts">Save the sharks</a></li>
+                     <li><a href="#asf">amazing shark facts</a></li>
+
+                </ul>
+            </nav>
+            <div class="content">
+                <h3> welcome to this underwater world of sharks</h3>
+            </div>
+            
+      </header>
+      
+      <main>
+        <aside>
+            
+        </aside>
+        <section id="a" class="aboutsharks">
+            <div class="im">
+            <img src="data:image/webp;base64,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" alt="">
+            </div>
+            <div class="as">
+            <h2>
+                About sharks
+            </h2>
+            <p>
+                Sharks are fascinating marine animals that have lived in Earth's oceans for hundreds of millions of years.They belong to a group of fish with skeletons made of cartilage instead of bone.
+            </p>
+            </div>
+        </section>
+        <section id="pss">
+            <h2 class="label">
+                popular shark species
+            </h2>
+            <div class="cards">
+                <div class="card">
+                    <img src="" alt="">
+                    <h3>
+                        
+                    </h3>
+                    <p>
+
+                    </p>
+                </div>
+                <div class="card">
+                    <img src="" alt="">
+                    <h3>
+                        
+                    </h3>
+                    <p>
+
+                    </p>
+                </div>
+                <div class="card">
+                    <img src="" alt="">
+                    <h3>
+                        
+                    </h3>
+                    <p>
+
+                    </p>
+                </div>
+                <div class="card">
+                    <img src="" alt="">
+                    <h3>
+                        
+                    </h3>
+                    <p>
+
+                    </p>
+                </div>
+                <div class="card">
+                    <img src="" alt="">
+                    <h3>
+                        
+                    </h3>
+                    <p>
+
+                    </p>
+                </div>
+                <div class="card">
+                    <img src="" alt="">
+                    <h3>
+                        
+                    </h3>
+                    <p>
+
+                    </p>
+                </div>
+                
+            </div>
+        </section>
+        <section id="wdsl">
+            <h2 class="label">
+                Where do sharks live?
+            </h2>
+            <p class="c">
+                Sharks live in every major ocean on Earth—from warm, shallow coastal waters and coral reefs to the deep sea, and a few species even enter freshwater rivers.
+            </p>
+        </section>
+        <section id="wdse">
+            <h2 class="label">
+                What do sharks eat?
+                
+            </h2>
+                <p class="c">
+                    Sharks eat a wide range of prey depending on species, including fish, squid, crustaceans, mollusks, marine mammals like seals and sea lions, and in some cases plankton.
+                </p>            
+        </section>
+        <section id="sts">
+       
+            <h2 class="label">
+                Save the sharks
+            </h2>
+            <p class="c">
+                 Sharks play an important role in maintaining
+                    healthy ocean ecosystems. Protecting sharks
+                    helps protect the balance of marine life.
+            </p>
+        </section>
+        <section id="asf">
+            <h2 class="label">
+                   Amazing shark facts
+            </h2>
+            <ul style="list-style-type: disc;">
+                <li class="c" >Sharks have no bones, their skeletons are made of cartilage, making them lighter and more flexible. </li>
+                <li class="c">Their skin feels like sandpaper because it's covered in dermal denticles (tiny tooth-like scales).</li>
+                <li class="c">They have multiple rows of teeth, constantly replacing old ones throughout their lives. </li>
+                <li class="c" >Sharks have excellent night vision thanks to a reflective layer in their eyes called the tapetum.</li>
+                <li class="c">They can detect electric fields using special organs called the ampullae of Lorenzini.</li>
+            </ul>
+        </section>
+       
+      </main>
+      <footer>
+        <h4> designed by Devaansh</h4>
+      </footer>
+   </body>
+</html>
